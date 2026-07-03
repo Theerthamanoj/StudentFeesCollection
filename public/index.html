@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Fee Collection</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Fee Operations Dashboard</p>
+          <h1>Student Fee Collection</h1>
+          <p class="hero-text">
+            Capture fee payments with a clean workflow, persistent storage, and a simple administrative view.
+          </p>
+        </div>
+        <div class="hero-summary">
+          <div class="summary-card">
+            <span>Total Records</span>
+            <strong id="recordCount">0</strong>
+          </div>
+          <div class="summary-card">
+            <span>Total Fees</span>
+            <strong id="totalFees">Rs 0</strong>
+          </div>
+        </div>
+      </header>
+
+      <main class="grid-layout">
+        <section class="panel form-panel">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">New Entry</p>
+              <h2 id="formTitle">Add Student Fee</h2>
+            </div>
+            <button id="resetButton" class="ghost-button" type="button">Clear</button>
+          </div>
+
+          <form id="feeForm" class="fee-form">
+            <input type="hidden" id="recordId" />
+
+            <label>
+              <span>Student Name</span>
+              <input id="studentName" name="studentName" type="text" placeholder="Enter student name" required />
+            </label>
+
+            <label>
+              <span>Student ID</span>
+              <input id="studentId" name="studentId" type="text" placeholder="Enter student ID" required />
+            </label>
+
+            <label>
+              <span>Class</span>
+              <input id="className" name="className" type="text" placeholder="Enter class" required />
+            </label>
+
+            <label>
+              <span>Fees</span>
+              <input id="fees" name="fees" type="number" min="0" step="0.01" placeholder="Enter amount" required />
+            </label>
+
+            <button class="primary-button" type="submit" id="submitButton">Save Fee Record</button>
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </section>
+
+        <section class="panel table-panel">
+          <div class="panel-header">
+            <div>
+              <p class="section-kicker">Records</p>
+              <h2>Recent Collections</h2>
+            </div>
+          </div>
+
+          <div class="table-wrapper">
+            <table>
+              <thead>
+                <tr>
+                  <th>Student Name</th>
+                  <th>Student ID</th>
+                  <th>Class</th>
+                  <th>Fees</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="feeTableBody">
+                <tr>
+                  <td colspan="5" class="empty-state">No fee records available.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>

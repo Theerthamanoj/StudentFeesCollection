@@ -1,0 +1,77 @@
+[
+  {
+    "id": "1783051328952",
+    "studentName": "Updated Name",
+    "studentId": "STU-004",
+    "className": "9-C",
+    "fees": 3500,
+    "createdAt": "2026-07-03T04:02:08.952Z",
+    "updatedAt": "2026-07-03T04:02:08.963Z"
+  },
+  {
+    "id": "1783051328925",
+    "studentName": "John Doe",
+    "studentId": "STU-001",
+    "className": "10-A",
+    "fees": 5000,
+    "createdAt": "2026-07-03T04:02:08.925Z"
+  },
+  {
+    "id": "1782993490803",
+    "studentName": "Updated Name",
+    "studentId": "STU-004",
+    "className": "9-C",
+    "fees": 3500,
+    "createdAt": "2026-07-02T11:58:10.803Z",
+    "updatedAt": "2026-07-02T11:58:10.811Z"
+  },
+  {
+    "id": "1782993490775",
+    "studentName": "John Doe",
+    "studentId": "STU-001",
+    "className": "10-A",
+    "fees": 5000,
+    "createdAt": "2026-07-02T11:58:10.775Z"
+  },
+  {
+    "id": "1782993467112",
+    "studentName": "Updated Name",
+    "studentId": "STU-004",
+    "className": "9-C",
+    "fees": 3500,
+    "createdAt": "2026-07-02T11:57:47.112Z",
+    "updatedAt": "2026-07-02T11:57:47.130Z"
+  },
+  {
+    "id": "1782993467019",
+    "studentName": "John Doe",
+    "studentId": "STU-001",
+    "className": "10-A",
+    "fees": 5000,
+    "createdAt": "2026-07-02T11:57:47.019Z"
+  },
+  {
+    "id": "1782993008116",
+    "studentName": "Manoj K",
+    "studentId": "1001",
+    "className": "9-C",
+    "fees": 5000,
+    "createdAt": "2026-07-02T11:50:08.116Z"
+  },
+  {
+    "id": "1782992932045",
+    "studentName": "Browser Path Check",
+    "studentId": "T-2",
+    "className": "9-B",
+    "fees": 2200,
+    "createdAt": "2026-07-02T11:48:52.045Z"
+  },
+  {
+    "id": "1782992751313",
+    "studentName": "Test Student",
+    "studentId": "T-1",
+    "className": "12-A",
+    "fees": 1500,
+    "createdAt": "2026-07-02T11:45:51.313Z"
+  }
+]

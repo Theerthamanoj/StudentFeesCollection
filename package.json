@@ -1,0 +1,27 @@
+{
+  "name": "student-fee-collection",
+  "version": "1.0.0",
+  "description": "Full-stack student fee collection application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check public/app.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "student",
+    "fees",
+    "express",
+    "rest-api"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^6.3.4"
+  }
+}
